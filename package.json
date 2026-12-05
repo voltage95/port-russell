@@ -1,12 +1,12 @@
-{
+﻿{
   "name": "port-russell",
   "version": "1.0.0",
   "description": "API Port de Plaisance Russell",
-  "main": "index.js",
+  "main": "server.js",
   "type": "commonjs",
   "scripts": {
-    "start": "node index.js",
-    "dev": "node --watch index.js"
+    "start": "node server.js",
+    "dev": "node --watch server.js"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",
