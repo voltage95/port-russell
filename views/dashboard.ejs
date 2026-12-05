@@ -1,0 +1,10 @@
+<h1>Dashboard</h1>
+<p>Bienvenue sur le tableau de bord.</p>
+<a href="/docs">Documentation</a> | <a href="/auth/logout">Déconnexion</a>
+<h2>Catways</h2>
+<div id="list"></div>
+<script>
+fetch('/catways').then(r=>r.json()).then(data=>{
+  document.getElementById('list').innerHTML = data.map(c=>`<p>Catway ${c.catwayNumber} - ${c.type} - ${c.catwayState}</p>`).join('');
+});
+</script>
