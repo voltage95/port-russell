@@ -18,6 +18,10 @@ mongoose.connect(process.env.MONGO_URI)
 app.use('/auth', require('./routes/auth'));
 app.use('/catways', require('./routes/catways'));
 app.use('/users', require('./routes/Users'));
+app.use('/focaccias', require('./routes/focaccias'));
+app.use('/boissons', require('./routes/boissons'));
+app.use('/ingredients', require('./routes/ingredients'));
+app.use('/marques', require('./routes/marques'));
 
 app.get('/', (req, res) => res.render('index'));
 app.get('/dashboard', (req, res) => res.render('dashboard'));
